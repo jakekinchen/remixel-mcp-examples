@@ -1,5 +1,7 @@
 # Remixel MCP Examples & Live Visual Demos
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/jakekinchen-remixel-mcp-examples-wzsdtu?v=cbc49cd010fe478688167cc850aa87be)](https://m8ven.ai/mcp/jakekinchen-remixel-mcp-examples-wzsdtu?s=readme)
+
 Public setup guide, worked MCP workflows, WGSL shader sample, and genuine preview demos for **[Remixel](https://remixel.app/)** — a native, local-first live visuals and music visualizer app for **Mac (macOS 14.0+)**, **iPhone & iPad (iOS/iPadOS 17.4+)**, and **Apple TV (*Remixel Display*, tvOS 17.0+)**.
 
 ![Remixel macOS workspace showing the preset library, Dream Flow in Preview, and visual chat](media/remixel-workspace.webp)
